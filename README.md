@@ -29,4 +29,5 @@
 | 2026&#8209;11&#8209;28 | 🧠 [Classifier-Free Guidance: 분류기 없이 "조건부 − 무조건부" 방향으로 밀어 fidelity와 diversity를 맞바꾸는 법](concepts/2026-11-28.md) |
 | 2026&#8209;11&#8209;29 | 📄 [Flow Matching for Generative Modeling](papers/2026-11-29.md) |
 | 2026&#8209;11&#8209;30 | 🧠 [GQA: KV 헤드를 "그룹"으로 공유해 MHA 품질과 MQA 속도 사이를 잡는 법](concepts/2026-11-30.md) |
+| 2026&#8209;12&#8209;01 | 📄 [LoRA: Low-Rank Adaptation of Large Language Models](papers/2026-12-01.md) |
 <!-- LOG:END -->
