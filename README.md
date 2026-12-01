@@ -30,4 +30,5 @@
 | 2026&#8209;11&#8209;29 | 📄 [Flow Matching for Generative Modeling](papers/2026-11-29.md) |
 | 2026&#8209;11&#8209;30 | 🧠 [GQA: KV 헤드를 "그룹"으로 공유해 MHA 품질과 MQA 속도 사이를 잡는 법](concepts/2026-11-30.md) |
 | 2026&#8209;12&#8209;01 | 📄 [LoRA: Low-Rank Adaptation of Large Language Models](papers/2026-12-01.md) |
+| 2026&#8209;12&#8209;02 | 🧠 [Speculative Decoding: 작은 모델이 초안을 쓰고 큰 모델이 한 번에 검증해, 분포는 그대로 두고 2~3배 빨라지는 법](concepts/2026-12-02.md) |
 <!-- LOG:END -->
