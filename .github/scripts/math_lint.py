@@ -17,6 +17,8 @@ The only safe forms are the ones GitHub hands to MathJax verbatim:
 with text becomes inline $`...`$). It also rewrites the escapes above (\\lbrace \\rbrace \\Vert \\thinspace
 \\thickspace \\negthinspace \\cr) so the formulas stay correct either way.
 & inside inline math must be fixed by hand (keep the & in the text).
+Even in the safe forms, < and > are read as HTML: y_{<t} swallows the rest of the formula
+("Extra open brace or missing close brace"). Always write \\lt and \\gt; --fix rewrites them.
 Write money as \\$ (e.g. \\$294K) so it is never mistaken for math.
 
 Usage: python .github/scripts/math_lint.py [--fix] [files...]   (default: every *.md)
@@ -32,6 +34,28 @@ REPLACE = {
 ESCAPE = re.compile(r"\\[!-/:-@\[-`{-~]")  # backslash + ASCII punctuation
 MATH = re.compile(r"(?<!\\)\$\$.+?\$\$|(?<!\\)\$[^$\n]+?(?<!\\)\$", re.S)  # \$ = literal dollar (currency)
 CODE = re.compile(r"```.*?```|`[^`\n]*`", re.S)
+SAFE = re.compile(r"```math\n.*?```|\$`[^`\n]*`\$", re.S)  # the two verbatim math forms
+LTGT = re.compile(r"[<>]")
+
+
+def ltgt(formula):
+    """< and > -> \\lt and \\gt (with a space when a letter follows, e.g. \\lt t)."""
+    return LTGT.sub(lambda m: ("\\lt" if m.group(0) == "<" else "\\gt")
+                    + (" " if formula[m.end():m.end() + 1].isalpha() else ""), formula)
+
+
+def check_safe(path, text):
+    """Check / fix < and > inside ```math blocks and $`...`$. Returns (problems, fixed_text)."""
+    problems = []
+    for m in SAFE.finditer(text):
+        if LTGT.search(m.group(0)[7:-3] if m.group(0).startswith("```") else m.group(0)[2:-2]):
+            line = text.count("\n", 0, m.start()) + 1
+            problems.append(f"{path}:{line}: '<' or '>' in math -> use \\lt / \\gt (run with --fix)")
+
+    def fix(m):
+        s = m.group(0)
+        return s[:8] + ltgt(s[8:-3]) + s[-3:] if s.startswith("```") else "$`" + ltgt(s[2:-2]) + "`$"
+    return problems, SAFE.sub(fix, text)
 
 
 def clean(formula):
@@ -73,8 +97,9 @@ def check(path, fix):
             out.append("$`" + clean(inner.strip()) + "`$")
             pos = m.end()
     out.append(text[pos:])
+    safe_problems, new = check_safe(path, "".join(out))
+    problems += safe_problems
     if fix:
-        new = "".join(out)
         if new != text:
             with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(new)
