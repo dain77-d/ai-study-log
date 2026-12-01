@@ -5,6 +5,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # GitHub strips backslashes before MathJax runs: no \{ \} \| \, \; \! \\ \& and no & in inline math.
-      # See the docstring of the script for replacements; run it locally with --fix before committing.
+      # 1) GitHub Markdown/HTML pitfalls: inline math must be $`...`$, display math a ```math block,
+      #    no < > (use \lt \gt), no & in inline math, money as \$. Fix locally with --fix.
       - run: python3 .github/scripts/math_lint.py
+      # 2) Render every formula with MathJax 3 (GitHub's renderer): fails on missing braces and
+      #    undefined or unsupported commands (e.g. \thickspace), which GitHub shows as errors or red text.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save --silent mathjax-full@3.2.2
+      - run: node .github/scripts/mathjax_check.mjs

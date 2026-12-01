@@ -15,7 +15,7 @@ The only safe forms are the ones GitHub hands to MathJax verbatim:
            ```
 --fix converts plain $...$ to $`...`$ and every $$...$$ to a ```math block (a $$...$$ sharing its line
 with text becomes inline $`...`$). It also rewrites the escapes above (\\lbrace \\rbrace \\Vert \\thinspace
-\\thickspace \\negthinspace \\cr) so the formulas stay correct either way.
+\\mkern5mu \\negthinspace \\cr) so the formulas stay correct either way.
 & inside inline math must be fixed by hand (keep the & in the text).
 Even in the safe forms, < and > are read as HTML: y_{<t} swallows the rest of the formula
 ("Extra open brace or missing close brace"). Always write \\lt and \\gt; --fix rewrites them.
@@ -29,7 +29,7 @@ import sys
 
 REPLACE = {
     "\\{": "\\lbrace", "\\}": "\\rbrace", "\\|": "\\Vert",
-    "\\,": "\\thinspace", "\\;": "\\thickspace", "\\!": "\\negthinspace", "\\\\": "\\cr",
+    "\\,": "\\thinspace", "\\;": "\\mkern5mu", "\\!": "\\negthinspace", "\\\\": "\\cr",
 }
 ESCAPE = re.compile(r"\\[!-/:-@\[-`{-~]")  # backslash + ASCII punctuation
 MATH = re.compile(r"(?<!\\)\$\$.+?\$\$|(?<!\\)\$[^$\n]+?(?<!\\)\$", re.S)  # \$ = literal dollar (currency)
