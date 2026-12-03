@@ -32,4 +32,5 @@
 | 2026&#8209;12&#8209;01 | 📄 [LoRA: Low-Rank Adaptation of Large Language Models](papers/2026-12-01.md) |
 | 2026&#8209;12&#8209;02 | 🧠 [Speculative Decoding: 작은 모델이 초안을 쓰고 큰 모델이 한 번에 검증해, 분포는 그대로 두고 2~3배 빨라지는 법](concepts/2026-12-02.md) |
 | 2026&#8209;12&#8209;03 | 📄 [Adding Conditional Control to Text-to-Image Diffusion Models (ControlNet)](papers/2026-12-03.md) |
+| 2026&#8209;12&#8209;04 | 🧠 [Chinchilla: 모델 크기와 토큰 수를 "같은 비율"로 키워야 compute-optimal이라는 scaling law](concepts/2026-12-04.md) |
 <!-- LOG:END -->
