@@ -34,4 +34,5 @@
 | 2026&#8209;12&#8209;03 | 📄 [Adding Conditional Control to Text-to-Image Diffusion Models (ControlNet)](papers/2026-12-03.md) |
 | 2026&#8209;12&#8209;04 | 🧠 [Chinchilla: 모델 크기와 토큰 수를 "같은 비율"로 키워야 compute-optimal이라는 scaling law](concepts/2026-12-04.md) |
 | 2026&#8209;12&#8209;05 | 📄 [Visual Instruction Tuning (LLaVA)](papers/2026-12-05.md) |
+| 2026&#8209;12&#8209;06 | 🧠 [Switch Transformer: 토큰당 expert를 딱 1개만 골라, FLOPs는 그대로 두고 파라미터만 키우는 MoE](concepts/2026-12-06.md) |
 <!-- LOG:END -->
