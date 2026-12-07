@@ -36,4 +36,5 @@
 | 2026&#8209;12&#8209;05 | 📄 [Visual Instruction Tuning (LLaVA)](papers/2026-12-05.md) |
 | 2026&#8209;12&#8209;06 | 🧠 [Switch Transformer: 토큰당 expert를 딱 1개만 골라, FLOPs는 그대로 두고 파라미터만 키우는 MoE](concepts/2026-12-06.md) |
 | 2026&#8209;12&#8209;07 | 📄 [AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration](papers/2026-12-07.md) |
+| 2026&#8209;12&#8209;08 | 🧠 [DDIM: 같은 DDPM 모델로 "결정론적 경로"를 만들어 20~100 step에 샘플링하는 법](concepts/2026-12-08.md) |
 <!-- LOG:END -->
