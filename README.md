@@ -40,4 +40,5 @@
 | 2026&#8209;12&#8209;09 | 📄 [Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection](papers/2026-12-09.md) |
 | 2026&#8209;12&#8209;10 | 🧠 [GRPO: value model 없이 "같은 질문의 그룹 평균"을 baseline으로 쓰는 PPO 변형](concepts/2026-12-10.md) |
 | 2026&#8209;12&#8209;11 | 📄 [Scaling Rectified Flow Transformers for High-Resolution Image Synthesis (Stable Diffusion 3)](papers/2026-12-11.md) |
+| 2026&#8209;12&#8209;12 | 🧠 [Consistency Models: PF ODE 위의 모든 점을 "출발점"으로 보내, 노이즈에서 한 번에 샘플을 만드는 법](concepts/2026-12-12.md) |
 <!-- LOG:END -->
