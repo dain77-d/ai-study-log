@@ -42,4 +42,5 @@
 | 2026&#8209;12&#8209;11 | 📄 [Scaling Rectified Flow Transformers for High-Resolution Image Synthesis (Stable Diffusion 3)](papers/2026-12-11.md) |
 | 2026&#8209;12&#8209;12 | 🧠 [Consistency Models: PF ODE 위의 모든 점을 "출발점"으로 보내, 노이즈에서 한 번에 샘플을 만드는 법](concepts/2026-12-12.md) |
 | 2026&#8209;12&#8209;13 | 📄 [DINOv2: Learning Robust Visual Features without Supervision](papers/2026-12-13.md) |
+| 2026&#8209;12&#8209;14 | 🧠 [QLoRA: 4-bit로 얼린 베이스 모델에 LoRA만 학습해, 65B를 GPU 한 장(48GB)에서 파인튜닝하는 법](concepts/2026-12-14.md) |
 <!-- LOG:END -->
