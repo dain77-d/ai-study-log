@@ -45,4 +45,5 @@
 | 2026&#8209;12&#8209;14 | 🧠 [QLoRA: 4-bit로 얼린 베이스 모델에 LoRA만 학습해, 65B를 GPU 한 장(48GB)에서 파인튜닝하는 법](concepts/2026-12-14.md) |
 | 2026&#8209;12&#8209;15 | 📄 [DETRs Beat YOLOs on Real-time Object Detection (RT-DETR)](papers/2026-12-15.md) |
 | 2026&#8209;12&#8209;16 | 🧠 [Pre-LN vs Post-LN: LayerNorm을 residual "안"에 넣어 warm-up 없이 학습하는 법](concepts/2026-12-16.md) |
+| 2026&#8209;12&#8209;17 | 📄 [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](papers/2026-12-17.md) |
 <!-- LOG:END -->
