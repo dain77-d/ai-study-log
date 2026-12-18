@@ -47,4 +47,5 @@
 | 2026&#8209;12&#8209;16 | 🧠 [Pre-LN vs Post-LN: LayerNorm을 residual "안"에 넣어 warm-up 없이 학습하는 법](concepts/2026-12-16.md) |
 | 2026&#8209;12&#8209;17 | 📄 [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](papers/2026-12-17.md) |
 | 2026&#8209;12&#8209;18 | 🧠 [ALiBi: 위치 임베딩을 지우고 attention 점수에 "거리 × 기울기"만 빼서, 짧게 학습하고 길게 쓰는 법](concepts/2026-12-18.md) |
+| 2026&#8209;12&#8209;19 | 📄 [Mixtral of Experts](papers/2026-12-19.md) |
 <!-- LOG:END -->
